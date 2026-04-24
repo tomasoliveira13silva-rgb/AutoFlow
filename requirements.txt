@@ -1,0 +1,5 @@
+schedule
+# Bibliotecas padrão já incluídas no Python:
+# os
+# subprocess
+# tkinter
